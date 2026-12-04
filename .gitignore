@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# AWS credentials
+.aws/
+credentials
+*.pem
+
+# Secrets
+.env
+.env.*
+secrets.json
+config-secret.json
+
+# IDE
+.vscode/
