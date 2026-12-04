@@ -17,3 +17,4 @@ config-secret.json
 
 # IDE
 .vscode/
+day01/aws/
